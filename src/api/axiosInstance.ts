@@ -1,8 +1,8 @@
 import axios, { AxiosError, InternalAxiosRequestConfig, AxiosResponse } from "axios";
+import { urlSettings } from "../../settings/url-settings";
 
 const axiosInstance = axios.create({
-  // baseURL: import.meta.env.VITE_API_URL,
-  baseURL: "https://jsonplaceholder.typicode.com",
+  baseURL: urlSettings.apiBaseUrl,
 });
 
 // 요청 인터셉터 추가하기
